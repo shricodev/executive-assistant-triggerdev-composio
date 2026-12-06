@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/trigger.dev-4.8-4f46e5" alt="Trigger.dev SDK 4.8">
+  <img src="https://img.shields.io/badge/trigger.dev-4.9-4f46e5" alt="Trigger.dev SDK 4.9">
   <img src="https://img.shields.io/badge/composio-webhooks%20%2B%20tools-111827" alt="Composio webhooks and tools">
   <img src="https://img.shields.io/badge/next.js-16-000000" alt="Next.js 16">
   <img src="https://img.shields.io/badge/ai%20sdk-7-0a0a0a" alt="Vercel AI SDK 7">

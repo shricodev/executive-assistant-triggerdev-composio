@@ -21,11 +21,11 @@ importers:
         specifier: ^0.13.0
         version: 0.13.0(@composio/core@0.30.0(effect@3.22.5)(ws@8.21.3)(zod@4.6.7))(ai@7.0.177(zod@4.6.7))
       '@trigger.dev/react-hooks':
-        specifier: 4.8.7
-        version: 4.8.7(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.7)
+        specifier: 4.9.3
+        version: 4.9.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.7)
       '@trigger.dev/sdk':
-        specifier: 4.8.7
-        version: 4.8.7(@ai-sdk/otel@1.0.177(zod@4.6.7))(ai@7.0.177(zod@4.6.7))(react@19.3.0)(zod@4.6.7)
+        specifier: 4.9.3
+        version: 4.9.3(@ai-sdk/otel@1.0.177(zod@4.6.7))(ai@7.0.177(zod@4.6.7))(react@19.3.0)(zod@4.6.7)
       ai:
         specifier: ^7.0.177
         version: 7.0.177(zod@4.6.7)
@@ -85,8 +85,8 @@ importers:
         specifier: 4.3.3
         version: 4.3.3
       '@trigger.dev/build':
-        specifier: 4.8.7
-        version: 4.8.7(magicast@0.3.5)(typescript@5.9.3)(zod@4.6.7)
+        specifier: 4.9.3
+        version: 4.9.3(magicast@0.3.5)(supports-color@10.2.2)(typescript@5.9.3)(zod@4.6.7)
       '@types/node':
         specifier: ^22.20.5
         version: 22.20.5
@@ -112,8 +112,8 @@ importers:
         specifier: 4.3.3
         version: 4.3.3
       trigger.dev:
-        specifier: 4.8.7
-        version: 4.8.7(@cfworker/json-schema@4.1.6)(typescript@5.9.3)
+        specifier: 4.9.3
+        version: 4.9.3(@cfworker/json-schema@4.1.6)(typescript@5.9.3)
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -2368,8 +2368,8 @@ packages:
   '@tailwindcss/turbopack@4.3.3':
     resolution: {integrity: sha512-FgL4wRgItNdXcDjcgYUSd59gNsWqNVK4GotjZimZMmt7OOIkRNqH2QEUcRXLdBDXvwTsi5rkYxDxzfrFUkmObQ==}
 
-  '@trigger.dev/build@4.8.7':
-    resolution: {integrity: sha512-NkhL9/YfMHHwnN4A+NESEyCGtPvPTgiPaJe2aFLX62OQUP1+7qTvvNAIxF0RFqowg2dp5scnd2F0VFW/OxqNJQ==}
+  '@trigger.dev/build@4.9.3':
+    resolution: {integrity: sha512-e/gOwJYmTZJh2A4Aty6yvXyC5zJIOwXObY96m807+V3ITnIkKWDifGM2ylkETatmXBtI+LB8v9GiL9Wz2LBFOQ==}
     engines: {node: '>=18.20.0'}
     peerDependencies:
       '@typescript/typescript6': ^6.0.0
@@ -2380,21 +2380,21 @@ packages:
       typescript:
         optional: true
 
-  '@trigger.dev/core@4.8.7':
-    resolution: {integrity: sha512-oyTFKHUkCUbDSbTHkmNULQ3GIwZG+Ont5OtKeDEhnWQRBSQnJ8ewowwCaQ9FZRoUemnZubByzx90nJToSYxYSg==}
+  '@trigger.dev/core@4.9.3':
+    resolution: {integrity: sha512-ZM8UOSYfXp5lBYQj5pQZBGhqOsR0UavI+KVf27BXoZsfLACRc4GlPLeieqbv43YQ5GvJ2yNkdorh75xb80kneQ==}
     engines: {node: '>=18.20.0'}
     peerDependencies:
       zod: ^3.25.56 || ^4.0.0
 
-  '@trigger.dev/react-hooks@4.8.7':
-    resolution: {integrity: sha512-eq1JfqApPNRR2O25RxQHNwCIo4UVMmtk/ZSjcTlcQyBUDEJtNhSaotc8Xbs8agOLg59KJoE78opFAPpKTfCzLQ==}
+  '@trigger.dev/react-hooks@4.9.3':
+    resolution: {integrity: sha512-6qGm2cwpt2oFZTTZNDqTa0tOmAnQICwkr+WQa4pcmQRDmbf+yajUuGeD+AAaneJX/RkF0viP1g2CoR7ac5Lj4g==}
     engines: {node: '>=18.20.0'}
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
       react-dom: ^18.0 || ^19.0 || ^19.0.0-rc
 
-  '@trigger.dev/schema-to-json@4.8.7':
-    resolution: {integrity: sha512-nZ1He1HHZZ1RdTK8Cew5Te+LjO0n/acs2l3kCkyaTEbbjk25FRbLfhFfXnBVVLFfBGd3mRcbrI3pX0Ra28dU3g==}
+  '@trigger.dev/schema-to-json@4.9.3':
+    resolution: {integrity: sha512-BbkJgAF8kbMASst0HSoWH6uUwgSQmuNPCphbO84rjd0bHsLj6/s+eBcnWlM4DwQzKa8Is2JVhDk16saRDyCQrQ==}
     engines: {node: '>=18.20.0'}
     peerDependencies:
       '@sinclair/typebox': '>=0.34.30'
@@ -2415,8 +2415,8 @@ packages:
       valibot:
         optional: true
 
-  '@trigger.dev/sdk@4.8.7':
-    resolution: {integrity: sha512-7QZKpeyC8ORbHf6SXKsYGsRd5fOap9yYCe3QcsZqrAWB+Q9bM187Phe6eMMycksg6gKD2N2tYaqW6eD4PbjZug==}
+  '@trigger.dev/sdk@4.9.3':
+    resolution: {integrity: sha512-cgjBGU6DsnmdaxehVDf2MV9W+ftnQAtxTnJa+cxSDNcsANzxAGFO0Kc6f7nqx/RyWcf2a/ObdN1AzfO5hOpjPQ==}
     engines: {node: '>=18.20.0'}
     peerDependencies:
       '@ai-sdk/otel': '>=1.0.0-0 <2'
@@ -5331,8 +5331,8 @@ packages:
     resolution: {integrity: sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA==}
     engines: {node: '>=0.6'}
 
-  trigger.dev@4.8.7:
-    resolution: {integrity: sha512-buC//mvViJEOWzlxunDagVTnyuGJGRQMLw4tTpRqT3kfBKGVbosmJ11+y1ODRrrrFFNOMqbRe+8EyhB3rgXyAg==}
+  trigger.dev@4.9.3:
+    resolution: {integrity: sha512-gs7s2XARDy2oqjgNZiwyhqjZSqmdXUcrESXrUbWpOceBPZcZyyV2MRHJsdpSspn/CD2hpC3Fxxoe6RtQyJVIiQ==}
     engines: {node: '>=18.20.0'}
     hasBin: true
 
@@ -5693,9 +5693,6 @@ packages:
     engines: {node: '>=18.0.0'}
     peerDependencies:
       zod: ^3.25.0 || ^4.0.0
-
-  zod@4.5.4:
-    resolution: {integrity: sha512-sC95tT5iHHH9gtpj6A81kh+NEaRAUFN+qlUPDUbRfOMvNf5QCBqsb3WgvnpVtK5Y+4UfA6KqufotuTvMGiTlsA==}
 
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
@@ -6586,7 +6583,7 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@10.2.2)(zod@4.5.4)':
+  '@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@10.2.2)(zod@4.6.7)':
     dependencies:
       '@hono/node-server': 2.1.9(hono@4.13.19)
       ajv: 8.20.0
@@ -6603,8 +6600,8 @@ snapshots:
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
       raw-body: 3.0.2
-      zod: 4.5.4
-      zod-to-json-schema: 3.25.2(zod@4.5.4)
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
     optionalDependencies:
       '@cfworker/json-schema': 4.1.6
     transitivePeerDependencies:
@@ -7730,10 +7727,10 @@ snapshots:
       '@tailwindcss/oxide': 4.3.3
       tailwindcss: 4.3.3
 
-  '@trigger.dev/build@4.8.7(magicast@0.3.5)(supports-color@10.2.2)(typescript@5.9.3)(zod@4.5.4)':
+  '@trigger.dev/build@4.9.3(magicast@0.3.5)(supports-color@10.2.2)(typescript@5.9.3)(zod@4.6.7)':
     dependencies:
       '@prisma/config': 6.19.3(magicast@0.3.5)
-      '@trigger.dev/core': 4.8.7(supports-color@10.2.2)(zod@4.5.4)
+      '@trigger.dev/core': 4.9.3(supports-color@10.2.2)(zod@4.6.7)
       mlly: 1.8.2
       pkg-types: 1.3.1
       tinyglobby: 0.2.17
@@ -7747,62 +7744,7 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@trigger.dev/build@4.8.7(magicast@0.3.5)(typescript@5.9.3)(zod@4.6.7)':
-    dependencies:
-      '@prisma/config': 6.19.3(magicast@0.3.5)
-      '@trigger.dev/core': 4.8.7(zod@4.6.7)
-      mlly: 1.8.2
-      pkg-types: 1.3.1
-      tinyglobby: 0.2.17
-      tsconfck: 3.1.3(typescript@5.9.3)
-    optionalDependencies:
-      typescript: 5.9.3
-    transitivePeerDependencies:
-      - bufferutil
-      - magicast
-      - supports-color
-      - utf-8-validate
-      - zod
-
-  '@trigger.dev/core@4.8.7(supports-color@10.2.2)(zod@4.5.4)':
-    dependencies:
-      '@bugsnag/cuid': 3.2.2
-      '@electric-sql/client': 1.3.0
-      '@google-cloud/precise-date': 4.0.0
-      '@jsonhero/path': 1.0.21
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/api-logs': 0.219.0
-      '@opentelemetry/core': 2.8.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/exporter-logs-otlp-http': 0.219.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/exporter-metrics-otlp-http': 0.219.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/exporter-trace-otlp-http': 0.219.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/host-metrics': 0.38.3(@opentelemetry/api@1.9.1)
-      '@opentelemetry/instrumentation': 0.219.0(@opentelemetry/api@1.9.1)(supports-color@10.2.2)
-      '@opentelemetry/resources': 2.8.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-logs': 0.219.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-metrics': 2.8.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-base': 2.8.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-node': 2.8.0(@opentelemetry/api@1.9.1)
-      '@s2-dev/streamstore': 0.25.0(supports-color@10.2.2)
-      dequal: 2.0.3
-      eventsource: 3.0.7
-      eventsource-parser: 3.1.1
-      humanize-duration: 3.35.1
-      jose: 5.10.0
-      nanoid: 3.3.18
-      prom-client: 15.1.3
-      socket.io-client: 4.8.4(supports-color@10.2.2)
-      std-env: 3.10.0
-      tinyexec: 0.3.2
-      uncrypto: 0.1.3
-      zod: 4.5.4
-      zod-validation-error: 5.0.0(zod@4.5.4)
-    transitivePeerDependencies:
-      - bufferutil
-      - supports-color
-      - utf-8-validate
-
-  '@trigger.dev/core@4.8.7(zod@4.6.7)':
+  '@trigger.dev/core@4.9.3(supports-color@10.2.2)(zod@4.6.7)':
     dependencies:
       '@bugsnag/cuid': 3.2.2
       '@electric-sql/client': 1.3.0
@@ -7840,9 +7782,9 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@trigger.dev/react-hooks@4.8.7(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.7)':
+  '@trigger.dev/react-hooks@4.9.3(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.7)':
     dependencies:
-      '@trigger.dev/core': 4.8.7(zod@4.6.7)
+      '@trigger.dev/core': 4.9.3(supports-color@10.2.2)(zod@4.6.7)
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
       swr: 2.5.1(react@19.3.0)
@@ -7852,23 +7794,23 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@trigger.dev/schema-to-json@4.8.7(supports-color@10.2.2)(zod@4.5.4)':
+  '@trigger.dev/schema-to-json@4.9.3(supports-color@10.2.2)(zod@4.6.7)':
     dependencies:
       '@sodaru/yup-to-json-schema': 2.0.1
-      '@trigger.dev/core': 4.8.7(supports-color@10.2.2)(zod@4.5.4)
+      '@trigger.dev/core': 4.9.3(supports-color@10.2.2)(zod@4.6.7)
       effect: 3.22.5
-      zod: 4.5.4
-      zod-to-json-schema: 3.25.2(zod@4.5.4)
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  '@trigger.dev/sdk@4.8.7(@ai-sdk/otel@1.0.177(zod@4.6.7))(ai@7.0.177(zod@4.6.7))(react@19.3.0)(zod@4.6.7)':
+  '@trigger.dev/sdk@4.9.3(@ai-sdk/otel@1.0.177(zod@4.6.7))(ai@7.0.177(zod@4.6.7))(react@19.3.0)(zod@4.6.7)':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/semantic-conventions': 1.41.1
-      '@trigger.dev/core': 4.8.7(zod@4.6.7)
+      '@trigger.dev/core': 4.9.3(supports-color@10.2.2)(zod@4.6.7)
       uncrypto: 0.1.3
       zod: 4.6.7
     optionalDependencies:
@@ -10942,19 +10884,19 @@ snapshots:
 
   toidentifier@1.0.1: {}
 
-  trigger.dev@4.8.7(@cfworker/json-schema@4.1.6)(typescript@5.9.3):
+  trigger.dev@4.9.3(@cfworker/json-schema@4.1.6)(typescript@5.9.3):
     dependencies:
       '@babel/parser': 7.29.14
       '@clack/prompts': 0.11.0
       '@depot/cli': 0.0.1-cli.2.80.0
-      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.6)(supports-color@10.2.2)(zod@4.5.4)
+      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.6)(supports-color@10.2.2)(zod@4.6.7)
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.219.0
       '@opentelemetry/instrumentation': 0.219.0(@opentelemetry/api@1.9.1)(supports-color@10.2.2)
       '@s2-dev/streamstore': 0.25.0(supports-color@10.2.2)
-      '@trigger.dev/build': 4.8.7(magicast@0.3.5)(supports-color@10.2.2)(typescript@5.9.3)(zod@4.5.4)
-      '@trigger.dev/core': 4.8.7(supports-color@10.2.2)(zod@4.5.4)
-      '@trigger.dev/schema-to-json': 4.8.7(supports-color@10.2.2)(zod@4.5.4)
+      '@trigger.dev/build': 4.9.3(magicast@0.3.5)(supports-color@10.2.2)(typescript@5.9.3)(zod@4.6.7)
+      '@trigger.dev/core': 4.9.3(supports-color@10.2.2)(zod@4.6.7)
+      '@trigger.dev/schema-to-json': 4.9.3(supports-color@10.2.2)(zod@4.6.7)
       ansi-escapes: 7.3.0
       braces: 3.0.3
       c12: 1.11.2(magicast@0.3.5)
@@ -10996,8 +10938,8 @@ snapshots:
       tinyexec: 0.3.2
       tinyglobby: 0.2.17
       xdg-app-paths: 8.3.0
-      zod: 4.5.4
-      zod-validation-error: 5.0.0(zod@4.5.4)
+      zod: 4.6.7
+      zod-validation-error: 5.0.0(zod@4.6.7)
     transitivePeerDependencies:
       - '@cfworker/json-schema'
       - '@sinclair/typebox'
@@ -11323,10 +11265,6 @@ snapshots:
 
   yoctocolors@2.2.0: {}
 
-  zod-to-json-schema@3.25.2(zod@4.5.4):
-    dependencies:
-      zod: 4.5.4
-
   zod-to-json-schema@3.25.2(zod@4.6.7):
     dependencies:
       zod: 4.6.7
@@ -11335,14 +11273,8 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  zod-validation-error@5.0.0(zod@4.5.4):
-    dependencies:
-      zod: 4.5.4
-
   zod-validation-error@5.0.0(zod@4.6.7):
     dependencies:
       zod: 4.6.7
-
-  zod@4.5.4: {}
 
   zod@4.6.7: {}
